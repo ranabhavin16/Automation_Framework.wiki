@@ -36,3 +36,21 @@ Example of Naming convention of **class** - **TestCase_01_ValidateRegistrationDo
 * Whenever create class than extends with base class i.e **TestBase**
 * Example - **public class TestCase_01_ValidateRegistrationDoneSuccessfully extends TestBase**
 * So, all the methods that are created in TestBase class we can use it easily.
+***
+### How to Use Methods That are created in TestBase class
+1. There are methods like **type(String locator,String value)** , **click(String locator)** , **openURL(String url)**, **isElementEnabled(String locator)**, **getText(String locator)**.
+2. **type(String locator,String value)**
+- This method is used for the type/sendkeys values in any input filed.
+- e.g. **type("register_email_field_CSS", "bhavin3@qa.com");**
+3. **click(String locator)**
+- This method is used for the click on any button or any link.
+- e.g.** click("register_button_XPATH");**
+4. **openURL(String url)**
+- This method is used for the open URL.
+- e.g. openURL("testSiteURL");
+5. **isElementEnabled(String locator)**
+- This method is used to check weather element is enabled or disabled.
+- e.g. isElementEnabled("register_button_XPATH")
+6. **getText(String locator)**
+- This method is used to get the text from the element.
+- e.g. getText("password_required_text_XPATH")
