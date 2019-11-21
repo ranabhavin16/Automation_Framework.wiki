@@ -21,4 +21,18 @@ Locators properties file (**OR.properties**) available in **src/test/resource/pr
 So, Whenever you find unique locator from the webpage write it down in **OR.properties** file.
 Now, there are some rules to write locators.
 e.g. If you find xpath for **username field**  than your unique locator must be follow this rule. 
-so, Unique locator would be like - **username_XPATH**
+so, Unique locator would be like - **username_XPATH**.
+Suppose now AT found unique id than unique locator would be like - **username_ID**. So, Whatever locator you found at the end mention that locator also.
+Examples of username locator:
+1. username_XPATH
+2. username_ID
+3. username_NAME
+4. username_CSS
+5. username_LINKTEXT
+***
+### Rules for Writing Automation Test Case
+Create a class in **com.bhavin.testCases** **package** using valid naming convention as I followed in **src/test/java**.
+Example of Naming convention of **class** - **TestCase_01_ValidateRegistrationDoneSuccessfully**.
+* Whenever create class than extends with base class i.e **TestBase**
+* Example - **public class TestCase_01_ValidateRegistrationDoneSuccessfully extends TestBase**
+* So, all the methods that are created in TestBase class we can use it easily.
