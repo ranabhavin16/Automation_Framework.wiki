@@ -64,6 +64,8 @@ import org.testng.annotations.Test;
 
 import com.bhavin.base.TestBase;
 import com.bhavin.utilities.Messages;
+```
+```
 
 public class TestCase_05_ValidateUserCanNotLoggedInWithoutPassword extends TestBase {
 
@@ -89,3 +91,25 @@ public class TestCase_05_ValidateUserCanNotLoggedInWithoutPassword extends TestB
 	}
 
 }
+```
+
+***
+### How to Run Individual Test Case
+Now, If you want to run the test case than **Right click on particular class from the testcases package and click on Run As > TestNG Test**.
+***
+### How to Create Test Suite
+- **Right click** on the **Project > TestNG > Convert to TestNG**
+- So it will open the pop up
+- Now, **Add the location** you want to add testng.xml (File name can be changed)  file.
+- For better, location for store the file in **src/test/resources/runners**
+- Click on **Finish**.
+
+***
+### Issues Facing While Import the Project in Eclipse
+- If it shows **maven project error **than go to project directory/structure and open CMD there and type command : **mvn eclipse:eclipse **
+- If any error found regarding the project import than **right click on the project > Maven > Update Project...**
+- If any new error found than **click on Project Menu > Click Clean**
+***
+### How to Add Jar Files in pom.xml
+- If you need any jar files than try to search on [Maven Repository](https://mvnrepository.com/)
+- And add it in **pom.xml** under the `<dependencies><dependencies>` section
