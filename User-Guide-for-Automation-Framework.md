@@ -54,3 +54,5 @@ Example of Naming convention of **class** - **TestCase_01_ValidateRegistrationDo
 6. **getText(String locator)**
 - This method is used to get the text from the element.
 - e.g. getText("password_required_text_XPATH")
+***
+### Demo Test Case Code for the Automation
